@@ -1,0 +1,20 @@
+[
+    {
+        "title": "Interstellar",
+        "genre": "Sci-Fi / Adventure",
+        "duration": "2h 49m",
+        "price": 250
+    },
+    {
+        "title": "Inception",
+        "genre": "Sci-Fi / Action",
+        "duration": "2h 28m",
+        "price": 220
+    },
+    {
+        "title": "The Dark Knight",
+        "genre": "Action / Crime / Drama",
+        "duration": "2h 32m",
+        "price": 200
+    }
+]

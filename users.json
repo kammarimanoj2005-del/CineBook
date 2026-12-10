@@ -1,0 +1,22 @@
+[
+  {
+    "name": "mahesh",
+    "email": "mahesh@gmail.com",
+    "password_salt": "8ab19b2c0bcbfdc112d637f7993620ad",
+    "password_hash": "60bc3d2a22779604765070a2003683394caa2d2d8263fdc81181a938f2873144"
+  },
+  {
+    "name": "sirigiri mahesh kumar",
+    "email": "sirigirim086@gmail.com",
+    "password_salt": "c98416a2a1ee9f3a766ee29518f5a1a8",
+    "password_hash": "5d281f36d49f72f952086bd91f34ff0da166877130707602a460abd680c33b2d"
+  },
+  {
+    "name": "manoj kammari",
+    "email": "kammarimanoj2005@gmail.com",
+    "password_salt": "bac00e89fe8e444824bdae142f63366a",
+    "password_hash": "aea14feb9d1a7ccb99b6ad530c022259a8d6290f326fa28ed3d67a2e8682706d",
+    "password_algorithm": "pbkdf2_sha256",
+    "password_iterations": 310000
+  }
+]

@@ -1,0 +1,102 @@
+[
+    {
+        "booking_id": "BK-836655",
+        "customer_name": "mahehs",
+        "movie": "Interstellar",
+        "showtime": "10:30 AM",
+        "seats": [
+            "A5",
+            "A6",
+            "A7"
+        ],
+        "total_price": 750,
+        "timestamp": "2026-10-27 01:31:03",
+        "status": "Cancelled",
+        "cancellation_timestamp": "2026-12-08 14:44:58"
+    },
+    {
+        "booking_id": "BK-715557",
+        "customer_name": "sirigiri",
+        "movie": "Interstellar",
+        "date": "Tue, 27 Oct 2026",
+        "showtime": "10:30 AM",
+        "seats": [
+            "A3",
+            "A4"
+        ],
+        "total_price": 500,
+        "timestamp": "2026-10-27 01:40:34",
+        "status": "Cancelled",
+        "cancellation_timestamp": "2026-12-08 14:45:05"
+    },
+    {
+        "booking_id": "BK-386840",
+        "customer_name": "sirigir",
+        "movie": "The Dark Knight",
+        "theatre": "PVR: Nexus Mall (Audi 1)",
+        "show_date": "Tue, 27 Oct 2026",
+        "showtime": "10:30 AM",
+        "seats": [
+            "A4",
+            "A5"
+        ],
+        "ticket_count": 2,
+        "total_price": 400,
+        "timestamp": "2026-10-27 01:48:14",
+        "status": "Cancelled",
+        "cancellation_timestamp": "2026-10-27 11:49:43"
+    },
+    {
+        "booking_id": "BK-274369",
+        "customer_name": "mngfdsdfgh",
+        "movie": "Interstellar",
+        "theatre": "PVR: Nexus Mall (Audi 1)",
+        "show_date": "Tue, 08 Dec 2026",
+        "showtime": "10:30 AM",
+        "seats": [
+            "C4",
+            "C5",
+            "C6"
+        ],
+        "ticket_count": 3,
+        "total_price": 750,
+        "timestamp": "2026-12-08 14:32:53",
+        "status": "Cancelled",
+        "cancellation_timestamp": "2026-12-08 14:44:47"
+    },
+    {
+        "booking_id": "BK-877464",
+        "customer_name": "mnasdf",
+        "movie": "Interstellar",
+        "theatre": "PVR: Nexus Mall (Audi 1)",
+        "show_date": "Tue, 08 Dec 2026",
+        "showtime": "10:30 AM",
+        "seats": [
+            "A3",
+            "A4",
+            "A5"
+        ],
+        "ticket_count": 3,
+        "total_price": 750,
+        "timestamp": "2026-12-08 14:45:25",
+        "status": "Confirmed"
+    },
+    {
+        "booking_id": "BK-968589",
+        "customer_name": "ddf",
+        "movie": "Interstellar",
+        "theatre": "PVR: Nexus Mall (Audi 1)",
+        "show_date": "Tue, 08 Dec 2026",
+        "showtime": "10:30 AM",
+        "seats": [
+            "E4",
+            "E5",
+            "E6"
+        ],
+        "ticket_count": 3,
+        "total_price": 750,
+        "timestamp": "2026-12-08 14:46:55",
+        "status": "Cancelled",
+        "cancellation_timestamp": "2026-12-08 14:47:39"
+    }
+]
